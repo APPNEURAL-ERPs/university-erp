@@ -1,3 +1,3 @@
-# Intellistra-University
+# university-erp
 
 University ERP — powered by APPNEURAL
